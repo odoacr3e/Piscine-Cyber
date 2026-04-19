@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "axios": "^1.15.0",
+    "browsers": "^1.0.2",
+    "cheerio": "^1.2.0",
+    "fs": "^0.0.1-security",
+    "globe": "^0.2.0",
+    "node-downloader-helper": "^2.1.11",
+    "puppeteer": "^24.41.0"
+  },
+  "name": "js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "spider.js",
+  "scripts": {
+    "modules": "npm install --save node-downloader-helper; npm install cheerio; npm install puppeteer; npm install fs; npx puppeteer browsers install chrome",
+    "start": "node spider.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
